@@ -128,6 +128,9 @@ button:hover {
   border: none;
   border-radius: 15px;
 }
+.gameInput::placeholder {
+  font-size: 20px;
+}
 
 .hintContainer {
   display: flex;
