@@ -7,6 +7,8 @@ const playConEl = document.querySelector(".playContainer");
 const gameInputEl = document.getElementById("gameInput");
 const hintConEl = document.querySelector(".hintContainer");
 
+const obs = {};
+
 rulesBtnEl.addEventListener("click", () => {
   mainConEl.classList.add("deacMainContainer");
   rulesConEl.classList.remove("deacRulesContainer");
@@ -105,9 +107,11 @@ function check(event) {
       numEl.classList.add("numSide");
       for (let e = 0; e < 4; e++) {
         div = document.createElement("div");
+        div.classList.add("numDiv");
         div.innerText = `${listI[e]}`;
         numEl.appendChild(div);
       }
+
       innerConEl.appendChild(numEl);
 
       spanEl = document.createElement("span");
@@ -118,9 +122,11 @@ function check(event) {
       hintEl.classList.add("hintSide");
       cdEl = document.createElement("div");
       cdEl.innerText = `${cd}`;
+      cdEl.classList.add("cdDiv");
       hintEl.appendChild(cdEl);
       cpEl = document.createElement("div");
       cpEl.innerText = `${cp}`;
+      cpEl.classList.add("cpDiv");
       hintEl.appendChild(cpEl);
       innerConEl.appendChild(hintEl);
 

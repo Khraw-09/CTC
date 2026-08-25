@@ -152,15 +152,36 @@ button:hover {
 .numSide {
   column-gap: 5px;
   margin-right: 10px;
+  text-align: center;
 }
 .numSide div,
 .hintSide div {
   margin: 10px;
 }
+.numDiv.activeDiv {
+  background-color: lime;
+  color: black;
+  width: 20px;
+  border-radius: 5px;
+}
 
 .hintSide {
   margin-left: 10px;
   column-gap: 10px;
+}
+.cdDiv,
+.cpDiv {
+  font-weight: 700;
+  border-radius: 5px;
+  width: 20px;
+  text-align: center;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.7);
+}
+.cdDiv {
+  background-color: rgb(12, 160, 12);
+}
+.cpDiv {
+  background-color: rgb(180, 20, 20);
 }
 
 .playContainer.deacPlayContainer {
