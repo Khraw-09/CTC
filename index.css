@@ -103,6 +103,7 @@ button:hover {
 
 .playContainer {
   position: absolute;
+  height: 100vh;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -110,6 +111,7 @@ button:hover {
   border: none;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   width: 20%;
   row-gap: 20px;
 }
@@ -186,4 +188,7 @@ button:hover {
 
 .playContainer.deacPlayContainer {
   visibility: hidden;
+}
+
+@media (max-width: 900px) {
 }
